@@ -1,0 +1,6 @@
+projectKey=projet-test-sonar
+serverUrl=http://localhost:9000
+serverVersion=2025.5.0.113872
+dashboardUrl=http://localhost:9000/dashboard?id=projet-test-sonar
+ceTaskId=96728b8b-6156-4987-b1f6-83c9ac01640a
+ceTaskUrl=http://localhost:9000/api/ce/task?id=96728b8b-6156-4987-b1f6-83c9ac01640a
